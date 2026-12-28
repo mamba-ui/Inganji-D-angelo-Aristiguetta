@@ -2,407 +2,533 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ngariji Tiangelo Aristigueta | Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
+  <title>Inganji D'angelo Aristiguetta | Personal Website</title>
 
-body {
-    background: #090909;
-    color: white;
-    font-family: Arial, sans-serif;
-    line-height: 1.6;
-}
+  <meta name="description"
+    content="The personal portfolio of Inganji D'angelo Aristiguetta, featuring basketball, programming, technology and personal interests.">
 
-:root {
-    --gold: #d4af37;
-    --dark: #090909;
-}
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 22px 8%;
-    border-bottom: 1px solid #292929;
-    position: sticky;
-    top: 0;
-    background: #090909;
-    z-index: 10;
-}
+    html {
+      scroll-behavior: smooth;
+    }
 
-.logo {
-    color: var(--gold);
-    font-size: 21px;
-    font-weight: bold;
-}
+    body {
+      font-family: Arial, sans-serif;
+      background: #080808;
+      color: #f5f5f5;
+      line-height: 1.7;
+    }
 
-nav {
-    display: flex;
-    gap: 24px;
-}
+    :root {
+      --gold: #d6ad45;
+      --dark: #080808;
+      --card: #151515;
+      --muted: #b8b8b8;
+    }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    font-size: 14px;
-}
-
-nav a:hover {
-    color: var(--gold);
-}
-
-.menu {
-    display: none;
-    background: none;
-    border: none;
-    color: white;
-    font-size: 27px;
-    cursor: pointer;
-}
-
-.hero {
-    min-height: 85vh;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 40px;
-    padding: 70px 10%;
-}
-
-.hero-text {
-    max-width: 600px;
-}
-
-.hero-text h3 {
-    color: var(--gold);
-    letter-spacing: 4px;
-    margin-bottom: 15px;
-}
-
-.hero-text h1 {
-    font-size: clamp(38px, 6vw, 65px);
-    line-height: 1.1;
-    margin-bottom: 20px;
-}
-
-.hero-text p {
-    color: #bbb;
-    margin-bottom: 28px;
-}
-
-.gold {
-    color: var(--gold);
-}
-
-.btn {
-    display: inline-block;
-    background: var(--gold);
-    color: black;
-    padding: 13px 25px;
-    text-decoration: none;
-    font-weight: bold;
-    border-radius: 4px;
-}
-
-.btn:hover {
-    background: white;
-}
-
-.hero img {
-    width: 340px;
-    max-width: 100%;
-    height: 430px;
-    object-fit: cover;
-    object-position: center top;
-    border-radius: 12px;
-    border: 2px solid var(--gold);
-}
-
-section {
-    padding: 85px 10%;
-}
-
-.section-title {
-    text-align: center;
-    color: var(--gold);
-    font-size: 32px;
-    margin-bottom: 35px;
-}
-
-.about {
-    background: #141414;
-    text-align: center;
-}
-
-.about p {
-    max-width: 750px;
-    margin: auto;
-    color: #ccc;
-}
-
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 25px;
-}
-
-.card {
-    background: #171717;
-    padding: 30px;
-    border: 1px solid #333;
-    border-radius: 10px;
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-7px);
-    border-color: var(--gold);
-}
-
-.card h3 {
-    color: var(--gold);
-    margin-bottom: 12px;
-}
-
-.card p {
-    color: #bbb;
-}
-
-.kobe {
-    background: #141414;
-    text-align: center;
-}
-
-.kobe p {
-    color: #ccc;
-    max-width: 650px;
-    margin: 12px auto;
-}
-
-.socials {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 20px;
-}
-
-.socials a {
-    color: var(--gold);
-    text-decoration: none;
-    border: 1px solid var(--gold);
-    padding: 12px 22px;
-    border-radius: 5px;
-}
-
-footer {
-    text-align: center;
-    padding: 25px;
-    color: #888;
-    border-top: 1px solid #333;
-}
-
-footer a {
-    color: var(--gold);
-}
-
-@media(max-width: 750px) {
-    .menu {
-        display: block;
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(8, 8, 8, 0.96);
+      border-bottom: 1px solid #292929;
     }
 
     nav {
-        display: none;
-        position: absolute;
-        top: 70px;
-        left: 0;
-        width: 100%;
-        background: #111;
-        flex-direction: column;
-        padding: 25px;
+      max-width: 1100px;
+      margin: auto;
+      padding: 18px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
     }
 
-    nav.show {
-        display: flex;
+    .logo {
+      color: var(--gold);
+      font-weight: bold;
+      font-size: 23px;
+      letter-spacing: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .menu-button {
+      display: none;
+      background: none;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 8px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 65px 22px;
     }
 
     .hero {
-        flex-direction: column;
-        text-align: center;
+      min-height: 570px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 45px;
+      align-items: center;
     }
 
-    .hero img {
-        width: 280px;
-        height: 350px;
+    .tag {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      font-size: 12px;
+      font-weight: bold;
     }
-}
-</style>
+
+    h1 {
+      font-size: clamp(35px, 6vw, 65px);
+      line-height: 1.12;
+      margin: 20px 0;
+    }
+
+    h1 span, h2 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 550px;
+      margin-bottom: 25px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 12px 24px;
+      background: var(--gold);
+      color: #080808;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      background: white;
+      transform: translateY(-3px);
+    }
+
+    .hero-image {
+      width: 100%;
+      max-height: 470px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 14px;
+      border: 2px solid var(--gold);
+    }
+
+    .image-caption {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    section {
+      border-top: 1px solid #242424;
+    }
+
+    h2 {
+      font-size: 34px;
+      margin-bottom: 18px;
+    }
+
+    .section-intro {
+      color: var(--muted);
+      max-width: 700px;
+      margin-bottom: 30px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 25px;
+      border: 1px solid #292929;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      border-color: var(--gold);
+      transform: translateY(-5px);
+    }
+
+    .card .symbol {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: var(--muted);
+    }
+
+    .quote {
+      background: #171717;
+      border-left: 4px solid var(--gold);
+      padding: 30px;
+      border-radius: 8px;
+      font-size: 21px;
+      margin-top: 25px;
+    }
+
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .social-links a {
+      color: var(--gold);
+      border: 1px solid #49402b;
+      padding: 10px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+
+    .social-links a:hover {
+      background: var(--gold);
+      color: #080808;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 15px;
+      border-top: 1px solid #292929;
+      color: var(--muted);
+    }
+
+    footer strong {
+      color: var(--gold);
+    }
+
+    @media (max-width: 750px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding-top: 40px;
+      }
+
+      .hero-image {
+        max-height: 400px;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .menu-button {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        right: 0;
+        background: #101010;
+        padding: 22px;
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
-    <div class="logo">NTA.</div>
+  <header>
+    <nav>
+      <div class="logo">IDA.</div>
 
-    <button class="menu" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+      <button class="menu-button" id="menuButton"
+        aria-expanded="false" aria-controls="navLinks">
+        MENU
+      </button>
 
-    <nav id="navigation">
-        <a href="#home" onclick="closeMenu()">Home</a>
-        <a href="#about" onclick="closeMenu()">About</a>
-        <a href="#basketball" onclick="closeMenu()">Basketball</a>
-        <a href="#programming" onclick="closeMenu()">Programming</a>
-        <a href="#social" onclick="closeMenu()">Socials</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#basketball">Basketball</a></li>
+        <li><a href="#programming">Programming</a></li>
+        <li><a href="#inspiration">Inspiration</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
     </nav>
-</header>
+  </header>
 
-<main>
+  <main>
 
-<section class="hero" id="home">
+    <!-- HOME -->
+    <div class="container hero" id="home">
 
-    <div class="hero-text">
-        <h3>WELCOME TO MY WORLD</h3>
+      <div>
+        <div class="tag">Welcome to my world</div>
 
-        <h1>NGARIJI TIANGELO
-        <span class="gold">ARISTIGUETA</span></h1>
+        <h1>
+          INGANJI<br>
+          <span>D'ANGELO</span><br>
+          ARISTIGUETTA
+        </h1>
 
         <p>
-            Basketball enthusiast, aspiring programmer
-            and technology lover. Passionate about
-            creativity, learning and innovation.
+          Basketball player, programming enthusiast and technology lover.
+          Welcome to my personal website, where I share my interests,
+          ideas and learning journey.
         </p>
 
-        <a href="#about" class="btn">DISCOVER MORE</a>
+        <a href="#about" class="button">Discover More</a>
+      </div>
+
+      <div>
+        <img
+          class="hero-image"
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/Kobe_Bryant1.jpg"
+          alt="Kobe Bryant, basketball player">
+
+        <p class="image-caption">
+          Basketball inspiration: Kobe Bryant.
+          Photo by Denise Cross,
+          <a href="https://commons.wikimedia.org/wiki/File:Kobe_Bryant1.jpg"
+             target="_blank" rel="noopener" style="color:#d6ad45;">
+            Wikimedia Commons
+          </a>, CC BY 2.0.
+        </p>
+      </div>
+
     </div>
 
-    <img
-    src="https://commons.wikimedia.org/wiki/Special:FilePath/Kobe_Bryant1.jpg"
-    alt="Kobe Bryant playing basketball">
-</section>
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container">
+        <div class="tag">Who am I?</div>
+        <h2>About <span>Me</span></h2>
 
-<section class="about" id="about">
-    <h2 class="section-title">ABOUT ME</h2>
+        <p class="section-intro">
+          My name is Inganji D'angelo Aristiguetta.
+          I enjoy basketball, programming, discovering new ideas
+          and learning about technology.
 
+          This website is a place where I can share my interests,
+          personal projects and achievements as I continue to grow.
+        </p>
+      </div>
+    </section>
+
+    <!-- BASKETBALL -->
+    <section id="basketball">
+      <div class="container">
+        <div class="tag">Passion and discipline</div>
+        <h2>My <span>Basketball</span> Journey</h2>
+
+        <p class="section-intro">
+          Basketball is one of my greatest interests.
+          I enjoy the teamwork, discipline, creativity and
+          determination that the game develops.
+        </p>
+
+        <div class="cards">
+
+          <div class="card">
+            <div class="symbol">🏀</div>
+            <h3>The Game</h3>
+            <p>
+              Basketball teaches me teamwork, focus
+              and dedication.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="symbol">🏆</div>
+            <h3>My Goals</h3>
+            <p>
+              I want to keep improving my basketball
+              skills and learning from every experience.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="symbol">⭐</div>
+            <h3>Inspiration</h3>
+            <p>
+              I admire athletes who combine hard work,
+              talent and determination.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMMING -->
+    <section id="programming">
+      <div class="container">
+        <div class="tag">Technology and creativity</div>
+        <h2>My <span>Programming</span> World</h2>
+
+        <p class="section-intro">
+          I am interested in coding, web development,
+          technology and creating useful digital projects.
+        </p>
+
+        <div class="cards">
+
+          <div class="card">
+            <div class="symbol">💻</div>
+            <h3>HTML & CSS</h3>
+            <p>
+              Learning to create attractive websites
+              and design modern web pages.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="symbol">⚙️</div>
+            <h3>JavaScript</h3>
+            <p>
+              Exploring how to make websites interactive
+              and functional.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="symbol">🚀</div>
+            <h3>Future Projects</h3>
+            <p>
+              Developing new ideas and building
+              creative digital experiences.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- INSPIRATION -->
+    <section id="inspiration">
+      <div class="container">
+        <div class="tag">The mindset</div>
+        <h2>My <span>Inspiration</span></h2>
+
+        <div class="quote">
+          "Great things come from hard work,
+          dedication and learning from every experience."
+        </div>
+
+        <p class="section-intro" style="margin-top:20px;">
+          I believe in continuous learning, discipline,
+          creativity and working towards meaningful goals.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <div class="tag">Connect with me</div>
+        <h2>Find Me <span>Online</span></h2>
+
+        <p class="section-intro">
+          Visit my public profiles and follow my journey.
+          Replace the example links below with your own accounts.
+        </p>
+
+        <div class="social-links">
+          <!-- Replace these example URLs with your real public profiles -->
+
+          <a href="https://instagram.com/YOUR_USERNAME"
+             target="_blank" rel="noopener">Instagram</a>
+
+          <a href="https://facebook.com/YOUR_USERNAME"
+             target="_blank" rel="noopener">Facebook</a>
+
+          <a href="https://x.com/YOUR_USERNAME"
+             target="_blank" rel="noopener">X / Twitter</a>
+
+          <a href="https://github.com/YOUR_USERNAME"
+             target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
     <p>
-        My name is Ngariji Tiangelo Aristigueta.
-        I am interested in basketball, programming,
-        science and technology. I enjoy discovering
-        new ideas, developing skills and working
-        towards a successful future.
+      © <span id="year"></span>
+      <strong>Inganji D'angelo Aristiguetta.</strong>
+      All rights reserved.
     </p>
-</section>
 
-<section id="basketball">
-    <h2 class="section-title">BASKETBALL</h2>
-
-    <div class="cards">
-
-        <div class="card">
-            <h3>My Passion</h3>
-            <p>
-                Basketball is one of my favourite sports.
-                I enjoy the teamwork, discipline and
-                creativity involved in the game.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>My Inspiration</h3>
-            <p>
-                Kobe Bryant inspires me through his
-                dedication, determination and commitment
-                to improving his skills.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>My Ambition</h3>
-            <p>
-                I want to continue developing my basketball
-                skills and learning from experienced players.
-            </p>
-        </div>
-
-    </div>
-</section>
-
-<section class="about" id="programming">
-    <h2 class="section-title">PROGRAMMING & TECHNOLOGY</h2>
-
-    <div class="cards">
-
-        <div class="card">
-            <h3>Web Development</h3>
-            <p>
-                Learning HTML, CSS and JavaScript
-                to create beautiful websites.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>Innovation</h3>
-            <p>
-                Interested in science, technology
-                and developing creative solutions.
-            </p>
-        </div>
-
-        <div class="card">
-            <h3>My Projects</h3>
-            <p>
-                A collection of my coding experiments,
-                ideas and future projects.
-            </p>
-        </div>
-
-    </div>
-</section>
-
-<section id="social">
-    <h2 class="section-title">CONNECT WITH ME</h2>
-
-    <div class="socials">
-        <!-- Replace these links with your own public profiles -->
-        <a href="https://www.instagram.com/" target="_blank"
-        rel="noopener noreferrer">Instagram</a>
-
-        <a href="https://www.facebook.com/" target="_blank"
-        rel="noopener noreferrer">Facebook</a>
-
-        <a href="https://github.com/" target="_blank"
-        rel="noopener noreferrer">GitHub</a>
-    </div>
-</section>
-
-</main>
-
-<footer>
-    <p>© 2026 Ngariji Tiangelo Aristigueta</p>
     <p>Basketball | Programming | Innovation</p>
-    <p>
-        Kobe Bryant photo:
-        <a href="https://commons.wikimedia.org/wiki/File:Kobe_Bryant1.jpg"
-        target="_blank" rel="noopener noreferrer">
-        Denise Cross, CC BY 2.0
-        </a>
-    </p>
-</footer>
+  </footer>
 
-<script>
-function toggleMenu() {
-    document.getElementById("navigation").classList.toggle("show");
-}
+  <script>
+    // Show the current year
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
 
-function closeMenu() {
-    document.getElementById("navigation").classList.remove("show");
-}
-</script>
+    // Mobile navigation menu
+    const menuButton = document.getElementById("menuButton");
+    const navLinks = document.getElementById("navLinks");
+
+    menuButton.addEventListener("click", function () {
+      const isOpen = navLinks.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", isOpen);
+    });
+
+    // Close the menu after selecting a link
+    document.querySelectorAll(".nav-links a").forEach(function(link) {
+      link.addEventListener("click", function() {
+        navLinks.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+      });
+    });
+  </script>
 
 </body>
 </html>
